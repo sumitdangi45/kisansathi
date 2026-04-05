@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Data - CropCareAI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .test-case {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        .test-case h4 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .test-case p {
+            margin: 5px 0;
+            color: #555;
+        }
+        .label-key {
+            font-weight: bold;
+            color: #667eea;
+        }
+        .expected {
+            background: #e8f5e9;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            color: #2e7d32;
+        }
+        .btn-back {
+            margin-top: 20px;
+        }
+        .city-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .city-item {
+            background: #e3f2fd;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 CropCareAI - Test Data & Sample Cases</h1>
+        
+        <!-- Crop Recommendation -->
+        <h2>🌾 Crop Recommendation Test Cases</h2>
+        
+        <div class="test-case">
+            <h4>Test Case 1: Rice Growing Conditions</h4>
+            <p><span class="label-key">Nitrogen (N):</span> 40</p>
+            <p><span class="label-key">Phosphorous (P):</span> 40</p>
+            <p><span class="label-key">Potassium (K):</span> 40</p>
+            <p><span class="label-key">pH:</span> 6.5</p>
+            <p><span class="label-key">Rainfall (mm):</span> 200</p>
+            <p><span class="label-key">City:</span> Delhi</p>
+            <div class="expected">✓ Expected Result: <strong>Rice</strong></div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 2: Wheat Growing Conditions</h4>
+            <p><span class="label-key">Nitrogen (N):</span> 60</p>
+            <p><span class="label-key">Phosphorous (P):</span> 45</p>
+            <p><span class="label-key">Potassium (K):</span> 45</p>
+            <p><span class="label-key">pH:</span> 7.0</p>
+            <p><span class="label-key">Rainfall (mm):</span> 50</p>
+            <p><span class="label-key">City:</span> Mumbai</p>
+            <div class="expected">✓ Expected Result: <strong>Wheat</strong></div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 3: Corn Growing Conditions</h4>
+            <p><span class="label-key">Nitrogen (N):</span> 60</p>
+            <p><span class="label-key">Phosphorous (P):</span> 60</p>
+            <p><span class="label-key">Potassium (K):</span> 60</p>
+            <p><span class="label-key">pH:</span> 6.5</p>
+            <p><span class="label-key">Rainfall (mm):</span> 60</p>
+            <p><span class="label-key">City:</span> Bangalore</p>
+            <div class="expected">✓ Expected Result: <strong>Corn</strong></div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 4: Potato Growing Conditions</h4>
+            <p><span class="label-key">Nitrogen (N):</span> 100</p>
+            <p><span class="label-key">Phosphorous (P):</span> 60</p>
+            <p><span class="label-key">Potassium (K):</span> 60</p>
+            <p><span class="label-key">pH:</span> 6.0</p>
+            <p><span class="label-key">Rainfall (mm):</span> 50</p>
+            <p><span class="label-key">City:</span> Pune</p>
+            <div class="expected">✓ Expected Result: <strong>Potato</strong></div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 5: Tomato Growing Conditions</h4>
+            <p><span class="label-key">Nitrogen (N):</span> 100</p>
+            <p><span class="label-key">Phosphorous (P):</span> 60</p>
+            <p><span class="label-key">Potassium (K):</span> 60</p>
+            <p><span class="label-key">pH:</span> 6.5</p>
+            <p><span class="label-key">Rainfall (mm):</span> 50</p>
+            <p><span class="label-key">City:</span> Chennai</p>
+            <div class="expected">✓ Expected Result: <strong>Tomato</strong></div>
+        </div>
+
+        <!-- Fertilizer Recommendation -->
+        <h2>🧪 Fertilizer Recommendation Test Cases</h2>
+        
+        <div class="test-case">
+            <h4>Test Case 1: Rice - Low Nitrogen</h4>
+            <p><span class="label-key">Crop Name:</span> Rice</p>
+            <p><span class="label-key">Nitrogen (N):</span> 20</p>
+            <p><span class="label-key">Phosphorous (P):</span> 40</p>
+            <p><span class="label-key">Potassium (K):</span> 40</p>
+            <div class="expected">✓ Expected: Nitrogen deficiency recommendation</div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 2: Wheat - High Phosphorous</h4>
+            <p><span class="label-key">Crop Name:</span> Wheat</p>
+            <p><span class="label-key">Nitrogen (N):</span> 60</p>
+            <p><span class="label-key">Phosphorous (P):</span> 80</p>
+            <p><span class="label-key">Potassium (K):</span> 45</p>
+            <div class="expected">✓ Expected: Phosphorous excess recommendation</div>
+        </div>
+
+        <div class="test-case">
+            <h4>Test Case 3: Corn - Low Potassium</h4>
+            <p><span class="label-key">Crop Name:</span> Corn</p>
+            <p><span class="label-key">Nitrogen (N):</span> 60</p>
+            <p><span class="label-key">Phosphorous (P):</span> 60</p>
+            <p><span class="label-key">Potassium (K):</span> 30</p>
+            <div class="expected">✓ Expected: Potassium deficiency recommendation</div>
+        </div>
+
+        <!-- Disease Detection -->
+        <h2>🍃 Disease Detection Test Cases</h2>
+        
+        <div class="test-case">
+            <h4>Test Case 1: Upload Any Leaf Image</h4>
+            <p><span class="label-key">Action:</span> Upload a plant leaf image</p>
+            <p><span class="label-key">Supported Crops:</span></p>
+            <ul>
+                <li>Tomato (healthy, Early blight, Late blight)</li>
+                <li>Potato (healthy, Early blight)</li>
+                <li>Apple (healthy, Apple scab)</li>
+                <li>Corn (healthy)</li>
+                <li>Grape (healthy)</li>
+                <li>Pepper (healthy)</li>
+            </ul>
+            <div class="expected">✓ Expected: Disease information with prevention tips</div>
+        </div>
+
+        <!-- Available Cities -->
+        <h2>🌍 Available Cities for Weather Data</h2>
+        <div class="city-list">
+            <div class="city-item">Delhi</div>
+            <div class="city-item">Mumbai</div>
+            <div class="city-item">Bangalore</div>
+            <div class="city-item">Pune</div>
+            <div class="city-item">Chennai</div>
+            <div class="city-item">Hyderabad</div>
+            <div class="city-item">Kolkata</div>
+            <div class="city-item">Ahmedabad</div>
+            <div class="city-item">Jaipur</div>
+            <div class="city-item">Lucknow</div>
+        </div>
+
+        <!-- Quick Test Workflow -->
+        <h2>📋 Quick Test Workflow</h2>
+        
+        <div class="test-case">
+            <h4>Step 1: Test Crop Recommendation</h4>
+            <ol>
+                <li>Go to "Crop Recommendation"</li>
+                <li>Enter Test Case 1 data (Rice)</li>
+                <li>Click "Predict"</li>
+                <li>Verify result shows "Rice"</li>
+            </ol>
+        </div>
+
+        <div class="test-case">
+            <h4>Step 2: Test Fertilizer Recommendation</h4>
+            <ol>
+                <li>Go to "Fertilizer Suggestion"</li>
+                <li>Enter Test Case 1 data (Rice with low nitrogen)</li>
+                <li>Click "Predict"</li>
+                <li>Verify result shows nitrogen deficiency</li>
+            </ol>
+        </div>
+
+        <div class="test-case">
+            <h4>Step 3: Test Disease Detection</h4>
+            <ol>
+                <li>Go to "Disease Detection"</li>
+                <li>Upload any plant leaf image</li>
+                <li>Click "Predict"</li>
+                <li>Verify result shows disease information</li>
+            </ol>
+        </div>
+
+        <div class="btn-back">
+            <a href="/" class="btn btn-primary btn-lg">← Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
